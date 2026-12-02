@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jangan Menyerah, Pertolongan Allah Dekat | Tausiyah Kang Suratman | Rumah Zakat</title>
+<meta name="description" content="Tausiyah Kang Suratman | Rumah Zakat: motivasi dengan ayat Al-Qur’an dan teladan Nabi ﷺ, dilengkapi ajakan donasi online, zakat, infak, dan wakaf.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --ink:#0A0A0A; --muted:#4d4d4d;
+  --orange:#F26522; --gold:#FFCB70; --soft:#FFF3E6; --line:#ecdccb;
+  --serif:'Newsreader',Georgia,'Times New Roman',serif;
+  --sans:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ar:'Amiri','Traditional Arabic','Scheherazade New',serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+.wrap{width:min(100% - 2.5rem,68ch);margin-inline:auto}
+.wide{width:min(100% - 2.5rem,1040px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:1rem}
+h3{font-size:1.35rem;margin:1.8rem 0 .5rem}
+p+p{margin-top:1rem}
+.ar{font-family:var(--ar);direction:rtl;line-height:1.9}
+
+.hero{background:var(--bg);border-top:10px solid var(--orange);padding:clamp(2.5rem,8vw,5rem) 0 clamp(3rem,8vw,5rem);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-12vmin;bottom:-30vmin;width:62vmin;height:62vmin;border-radius:50%;background:var(--gold);opacity:.35;pointer-events:none}
+.hero .wide{position:relative;z-index:1}
+.brandline{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;font-weight:700;margin-bottom:2rem}
+.brandline b{background:var(--orange);color:var(--ink);padding:.3rem .8rem;border-radius:999px;font-size:.95rem}
+.brandline span{color:var(--muted);font-size:.95rem;font-weight:500}
+.hero .ar{font-size:clamp(2.4rem,8vw,4.8rem);color:var(--orange);text-align:center;font-weight:700;margin:1rem 0 .4rem;animation:rise 1s ease both}
+.hero .tr{font-family:var(--serif);font-style:italic;text-align:center;font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--muted);margin-bottom:2.5rem}
+.hero h1{font-size:clamp(2.2rem,6.5vw,4.2rem);max-width:16ch;margin-bottom:1.2rem}
+.hero p.lead{max-width:52ch;color:var(--muted);font-size:1.15rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--orange);transition:transform .15s,background .15s}
+.btn.primary{background:var(--orange);color:var(--ink)}
+.btn.ghost{border-color:var(--ink);color:var(--ink)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .wide{display:flex;gap:1.4rem;overflow-x:auto;padding:.8rem 0;font-size:.92rem;font-weight:500;white-space:nowrap}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--orange)}
+nav a.give{margin-left:auto;color:var(--ink);font-weight:700}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+
+section{padding:clamp(3rem,7vw,5rem) 0}
+section+section{border-top:1px solid var(--line)}
+
+.verse{margin:1.8rem 0;padding:1.5rem 1.5rem 1.3rem;background:var(--soft);border-inline-start:5px solid var(--orange);border-radius:4px 14px 14px 4px}
+.verse .ar{font-size:1.9rem}
+.verse .id{font-family:var(--serif);font-size:1.15rem;margin-top:.8rem}
+.verse cite{display:block;font-style:normal;font-size:.88rem;color:var(--muted);margin-top:.5rem}
+.hadith{margin:1.5rem 0;padding-inline-start:1.2rem;border-inline-start:3px solid var(--gold);font-family:var(--serif);font-size:1.15rem}
+.hadith cite{display:block;font-family:var(--sans);font-style:normal;font-size:.88rem;color:var(--muted);margin-top:.3rem}
+
+.story{display:grid;gap:2rem}
+@media(min-width:820px){.story{grid-template-columns:1fr 1fr;gap:3rem}}
+.story>div{padding-top:1rem;border-top:4px solid var(--orange)}
+.story ul{padding-left:1.2rem;margin-top:.8rem}
+.story li+li{margin-top:.3rem}
+
+.give-sec{background:var(--orange);color:var(--ink);border:0!important}
+.give-sec .verse{background:rgba(255,255,255,.28);border-inline-start-color:var(--ink)}
+.give-sec .verse cite{color:var(--ink)}
+.pillars{display:grid;gap:1.8rem;margin:2.2rem 0}
+@media(min-width:820px){.pillars{grid-template-columns:repeat(3,1fr);gap:2.4rem}}
+.pillars>div{padding-top:1rem;border-top:3px solid var(--ink)}
+.pillars h3{margin-top:0}
+.pillars p{font-size:1rem}
+.pillars .ar{font-size:1.5rem;display:block;margin-bottom:.4rem}
+.links{display:grid;gap:1rem;margin-top:2rem}
+@media(min-width:820px){.links{grid-template-columns:repeat(3,1fr)}}
+.link{display:flex;flex-direction:column;gap:.3rem;padding:1.3rem;border-radius:14px;text-decoration:none;background:#fff;border:2px solid var(--ink);transition:background .15s,transform .15s}
+.link:hover{background:var(--gold);transform:translateY(-3px)}
+.link b{font-family:var(--serif);font-size:1.3rem}
+.link span{font-size:.92rem;color:var(--muted)}
+.link:hover span{color:var(--ink)}
+.consult{margin-top:2.5rem;padding-top:2rem;border-top:2px solid var(--ink);display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+.consult p{max-width:48ch;margin:0!important}
+
+ol.steps{list-style:none;padding:0;counter-reset:s;margin-top:1.5rem}
+ol.steps li{counter-increment:s;padding:1rem 0 1rem 3.2rem;position:relative;border-bottom:1px solid var(--line)}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:.9rem;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--gold);color:var(--ink);font-weight:700;display:grid;place-items:center}
+ol.steps b{font-family:var(--serif);font-size:1.2rem;display:block}
+
+.doa{text-align:center;background:var(--soft)}
+.doa .ar{font-size:clamp(1.8rem,5vw,2.6rem);color:var(--orange);margin:1.5rem 0 .6rem;font-weight:700}
+.doa .id{font-family:var(--serif);font-style:italic;font-size:1.2rem}
+.speaker{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.98rem}
+.speaker b{font-family:var(--serif);font-size:1.3rem;display:block}
+footer{background:var(--ink);color:#e8e8e8;padding:2.5rem 0 3rem;font-size:.92rem;text-align:center;border-bottom:8px solid var(--orange)}
+footer a{color:var(--gold)}
+
+.fab{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:25;background:var(--orange);color:var(--ink);font-weight:700;text-decoration:none;padding:.85rem 1.3rem;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="atas">
+  <div class="wide">
+    <div class="brandline"><b>Rumah Zakat</b><span>Tausiyah oleh Kang Suratman</span></div>
+    <p class="ar" lang="ar">فَإِنَّ مَعَ الْعُسْرِ يُسْرًا</p>
+    <p class="tr">“Maka sesungguhnya bersama kesulitan ada kemudahan.” (QS. Al-Insyirah: 5)</p>
+    <h1>Jangan menyerah, pertolongan Allah dekat.</h1>
+    <p class="lead">Tausiyah tentang sabar, ikhtiar, dan harapan dari Al-Qur’an dan teladan Rasulullah ﷺ, ditutup dengan jalan nyata untuk menolong sesama lewat donasi, zakat, infak, dan wakaf.</p>
+    <div class="btns">
+      <a class="btn primary" href="#tausiyah">Baca tausiyah</a>
+      <a class="btn ghost" href="#berbagi">Donasi sekarang</a>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Navigasi halaman">
+  <div class="wide">
+    <a href="#tausiyah">Kemudahan</a>
+    <a href="#teladan">Teladan Nabi ﷺ</a>
+    <a href="#ikhtiar">Ikhtiar</a>
+    <a href="#berbagi">Zakat &amp; Infak</a>
+    <a href="#langkah">Langkah praktis</a>
+    <a class="give" href="#berbagi">Donasi</a>
+  </div>
+</nav>
+
+<main>
+<section id="tausiyah">
+  <div class="wrap">
+    <p>Hadirin yang dirahmati Allah, hidup tidak selalu mulus. Ada saat kita lelah, gagal, kehilangan, bahkan merasa doa belum dijawab. Hari ini kita ingat satu pesan: <strong>jangan menyerah, karena pertolongan Allah selalu dekat.</strong></p>
+
+    <h2 style="margin-top:2.5rem">Setiap kesulitan ada kemudahan</h2>
+    <div class="verse">
+      <p class="ar" lang="ar">فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا</p>
+      <p class="id">“Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.”</p>
+      <cite>QS. Al-Insyirah: 5–6</cite>
+    </div>
+    <p>Allah mengulang ayat ini dua kali. Ulama menjelaskan, pengulangan itu penguat janji. Kemudahan itu <strong>bersama</strong> kesulitan, bukan sekadar sesudahnya. Di tengah masalah pun Allah sudah menyiapkan jalan keluar, hanya kita belum melihatnya.</p>
+    <p>Malam yang paling gelap adalah tanda fajar hampir tiba. Jangan berhenti melangkah saat kita hampir sampai.</p>
+
+    <h3>Allah tidak membebani di luar kemampuan</h3>
+    <div class="verse">
+      <p class="ar" lang="ar">لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا</p>
+      <p class="id">“Allah tidak membebani seseorang melainkan sesuai dengan kesanggupannya.”</p>
+      <cite>QS. Al-Baqarah: 286</cite>
+    </div>
+    <p>Kalau hari ini beban terasa berat, itu bukan tanda kita lemah. Itu tanda Allah percaya kita mampu memikulnya. Tidak ada ujian yang salah alamat.</p>
+  </div>
+</section>
+
+<section id="teladan">
+  <div class="wide">
+    <h2>Teladan Rasulullah ﷺ</h2>
+    <p style="max-width:62ch;margin-bottom:2rem">Beliau adalah manusia yang paling banyak diuji, tetapi tidak pernah putus asa. Dua peristiwa ini menunjukkan caranya.</p>
+    <div class="story">
+      <div>
+        <h3 style="margin-top:.5rem">Ujian di Thaif</h3>
+        <p>Setelah wafatnya Khadijah RA dan Abu Thalib, dua pelindung beliau, Rasulullah ﷺ pergi ke Thaif untuk berdakwah. Penduduknya menolak, mengusir, dan menyuruh anak-anak serta orang-orang bodoh melempari beliau dengan batu hingga kedua kaki beliau berdarah.</p>
+        <p>Malaikat penjaga gunung menawarkan untuk menimpakan dua gunung kepada mereka. Beliau menolak. Dalam hadits riwayat Bukhari dan Muslim, beliau berharap Allah mengeluarkan dari keturunan mereka orang-orang yang menyembah Allah semata.</p>
+        <ul>
+          <li>Di titik terendah, beliau tidak membalas dendam.</li>
+          <li>Beliau tetap berdoa dan berharap pada kebaikan.</li>
+          <li>Hasilnya terlihat kemudian: keturunan Thaif akhirnya menerima Islam.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="margin-top:.5rem">Di Gua Tsur</h3>
+        <p>Saat hijrah, Rasulullah ﷺ dan Abu Bakar RA bersembunyi di Gua Tsur. Kaum Quraisy mengejar hingga ke mulut gua. Abu Bakar cemas, dan Rasulullah ﷺ menenangkannya.</p>
+        <div class="verse" style="margin:1.2rem 0">
+          <p class="ar" lang="ar">لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا</p>
+          <p class="id">“Janganlah engkau bersedih, sesungguhnya Allah bersama kita.”</p>
+          <cite>QS. At-Taubah: 40</cite>
+        </div>
+        <p>Secara hitungan manusia mereka kalah jumlah. Tetapi mereka punya Allah, dan itu cukup. Ketika semua pintu seakan tertutup, ingatlah: Allah bersama kita.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ikhtiar">
+  <div class="wrap">
+    <h2>Jangan lemah, jangan bersedih</h2>
+    <div class="verse">
+      <p class="ar" lang="ar">وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنْتُمُ الْأَعْلَوْنَ إِنْ كُنْتُمْ مُؤْمِنِينَ</p>
+      <p class="id">“Janganlah kamu merasa lemah, dan janganlah pula bersedih hati, padahal kamulah orang-orang yang paling tinggi derajatnya, jika kamu beriman.”</p>
+      <cite>QS. Ali Imran: 139</cite>
+    </div>
+    <p>Ayat ini turun setelah kaum muslimin terluka di Perang Uhud. Allah tidak membiarkan mereka larut dalam duka. Kegagalan bukan akhir, tetapi pelajaran.</p>
+
+    <h3>Berusaha dan berubah</h3>
+    <div class="verse">
+      <p class="ar" lang="ar">إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ</p>
+      <p class="id">“Sesungguhnya Allah tidak mengubah keadaan suatu kaum sebelum mereka mengubah keadaan diri mereka sendiri.”</p>
+      <cite>QS. Ar-Ra’d: 11</cite>
+    </div>
+    <blockquote class="hadith">“Bersungguh-sungguhlah dalam hal yang bermanfaat bagimu, mintalah pertolongan kepada Allah, dan janganlah engkau lemah.”<cite>HR. Muslim</cite></blockquote>
+    <p>Usaha dulu, lalu serahkan hasilnya kepada Allah. Begitu pula pesan Nabi: ikatlah untamu, lalu bertawakallah.</p>
+
+    <h3>Jangan putus asa dari rahmat Allah</h3>
+    <div class="verse">
+      <p class="ar" lang="ar">لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ</p>
+      <p class="id">“Janganlah kamu berputus asa dari rahmat Allah.”</p>
+      <cite>QS. Az-Zumar: 53</cite>
+    </div>
+    <p>Sebesar apa pun dosa dan sekelam apa pun masa lalu, pintu taubat dan harapan selalu terbuka.</p>
+
+    <h3>Sikap mukmin saat diuji</h3>
+    <blockquote class="hadith">“Sungguh menakjubkan urusan orang mukmin. Semua urusannya baik baginya. Jika mendapat kebahagiaan ia bersyukur, dan itu baik baginya. Jika tertimpa kesusahan ia bersabar, dan itu pun baik baginya.”<cite>HR. Muslim</cite></blockquote>
+  </div>
+</section>
+
+<section id="berbagi" class="give-sec">
+  <div class="wide">
+    <h2>Salah satu jalan pertolongan Allah: menolong sesama</h2>
+    <p style="max-width:62ch">Kita sering berdoa agar Allah menolong kita. Allah juga mengajarkan bahwa pertolongan-Nya sering datang lewat tangan yang saling menolong.</p>
+    <div class="verse" style="max-width:68ch">
+      <p class="ar" lang="ar">مَثَلُ الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنبَتَتْ سَبْعَ سَنَابِلَ</p>
+      <p class="id">“Perumpamaan orang yang menginfakkan hartanya di jalan Allah seperti sebutir biji yang menumbuhkan tujuh tangkai, pada setiap tangkai ada seratus biji.”</p>
+      <cite>QS. Al-Baqarah: 261</cite>
+    </div>
+
+    <div class="pillars">
+      <div>
+        <span class="ar" lang="ar">زَكَاة</span>
+        <h3>Zakat</h3>
+        <p>“Ambillah zakat dari sebagian harta mereka, guna membersihkan dan menyucikan mereka.” (QS. At-Taubah: 103). Di dalam harta kita ada hak orang lain. Jika ditunaikan, harta bersih dan jiwa tenang.</p>
+      </div>
+      <div>
+        <span class="ar" lang="ar">صَدَقَة</span>
+        <h3>Infak &amp; sedekah</h3>
+        <p>Rasulullah ﷺ bersabda, “Sedekah tidak akan mengurangi harta.” (HR. Muslim). Yang berkurang hanya angka, sedangkan keberkahannya bertambah. Beliau paling dermawan, terlebih di bulan Ramadhan (HR. Bukhari dan Muslim).</p>
+      </div>
+      <div>
+        <span class="ar" lang="ar">وَقْف</span>
+        <h3>Wakaf</h3>
+        <p>Amal yang tidak terputus setelah wafat: sedekah jariyah, ilmu yang bermanfaat, dan anak saleh (HR. Muslim). Umar bin Khattab RA mewakafkan tanahnya di Khaibar, dan manfaatnya mengalir hingga kini.</p>
+      </div>
+    </div>
+
+    <p style="max-width:62ch">Memberi makan adalah amalan yang sangat dicintai Allah. Sedikit tapi rutin lebih baik daripada banyak tapi jarang. Pilih program di bawah ini:</p>
+
+    <div class="links">
+      <a class="link" href="https://linkrz.id/donasi.online" target="_blank" rel="noopener"><b>Donasi Online</b><span>Berdonasi, berzakat, atau berinfak dengan mudah dari mana saja.</span></a>
+      <a class="link" href="https://linkrz.id/DONOL-Ramadhan" target="_blank" rel="noopener"><b>Donasi Ramadhan</b><span>Kebaikan berlipat di bulan yang penuh berkah.</span></a>
+      <a class="link" href="https://linkrz.id/Berbagi-Makan-Bergizi" target="_blank" rel="noopener"><b>Berbagi Makan Bergizi</b><span>Hadirkan makanan bergizi untuk mereka yang membutuhkan.</span></a>
+    </div>
+
+    <div class="consult">
+      <p><strong>Bingung cara menghitung zakat atau memilih program wakaf?</strong><br>Konsultasikan seputar Zakat, Infak, Sedekah (ZIS), dan Wakaf.</p>
+      <a class="btn dark" href="https://linkrz.id/contact-me" target="_blank" rel="noopener">Konsultasi ZIS &amp; Wakaf</a>
+    </div>
+  </div>
+</section>
+
+<section id="langkah">
+  <div class="wrap">
+    <h2>Lima langkah praktis</h2>
+    <ol class="steps">
+      <li><b>Perbaiki hubungan dengan Allah</b>Jaga shalat, perbanyak doa dan istighfar.</li>
+      <li><b>Berusaha maksimal</b>Lakukan bagian kita dengan sungguh-sungguh.</li>
+      <li><b>Bertawakal</b>Serahkan hasilnya kepada Allah.</li>
+      <li><b>Bersabar dan berprasangka baik</b>Allah tidak pernah salah mengatur takdir.</li>
+      <li><b>Berkumpul dengan orang-orang saleh</b>Mereka menguatkan saat kita lemah.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="doa">
+  <div class="wrap">
+    <h2>Penutup</h2>
+    <p>Jika hari ini kita diuji, ingatlah bahwa bersama kesulitan ada kemudahan. Jika hari ini kita diberi kelapangan, jadikan itu jalan menolong mereka yang sedang diuji. Siapa yang menolong saudaranya, Allah akan menolongnya.</p>
+    <p class="ar" lang="ar">رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ</p>
+    <p class="id">“Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka.” (QS. Al-Baqarah: 201)</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn primary" href="https://linkrz.id/donasi.online" target="_blank" rel="noopener">Mulai berbagi hari ini</a>
+    </div>
+    <p class="speaker"><b>Kang Suratman</b>Rumah Zakat<br>Materi tausiyah</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wide">
+    <p>Tausiyah Kang Suratman | Rumah Zakat</p>
+    <p style="margin-top:.6rem">Wallahul muwaffiq ila aqwamit thariq. Wassalamu’alaikum warahmatullahi wabarakatuh.</p>
+    <p style="margin-top:.6rem"><a href="https://linkrz.id/donasi.online" target="_blank" rel="noopener">Donasi Online</a> · <a href="https://linkrz.id/DONOL-Ramadhan" target="_blank" rel="noopener">Donasi Ramadhan</a> · <a href="https://linkrz.id/Berbagi-Makan-Bergizi" target="_blank" rel="noopener">Berbagi Makan Bergizi</a> · <a href="https://linkrz.id/contact-me" target="_blank" rel="noopener">Konsultasi</a></p>
+  </div>
+</footer>
+
+<a class="fab" href="#berbagi">Donasi</a>
+</body>
+</html>
